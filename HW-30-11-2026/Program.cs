@@ -36,5 +36,6 @@ namespace HW_30_11_2026
                 }
             }
             Console.WriteLine(stringBuilder.ToString());
+        } 
     }
 }
